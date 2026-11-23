@@ -423,7 +423,46 @@ By looking in the code, the vulnerability practically leaps off the page as a po
 A Note about Static Source Code Review tools 
 
   Many organizations have started to use static source code scanner. 
-  Whle they undoubtedly have a place (Page 16) 
+  Whle they undoubtedly have a place in a comprehensive testing program, it is necessary to highlight some fundamental issues about why this approach is not effective when used alone. (Page 16) 
+  Static source code analysis alone cannot identify issues due to flaws in the design since it cannot understand the context in which code is constructed. 
+  Source code analysis tools are useful in determining security issues due to coding errors, however significant manual effort is required to validate the findings. 
+
+Deriving Security Test Requirements
+
+  To have a successful testing program, one must know what the testing objectives are. 
+  These objectives are specified by the security requirements.   
+  This section discusses in detail how to document requirements for security testing by deriving them from applicable standards and regulations, and from positive and negative requirements. 
+  It also discusses how security requirements effectively drive security testing during the SDLC and how security test data can be used to effectively manage software security risks. 
+
+Testing Objectives
+
+  One of the objectives of security testing is to validate that security controls operate as expected. 
+  This is documented via security requirements that describe the functionality of the security control. 
+  At a high level, this means proving confidentiality, integrity, and availability of the data as well as the service. 
+  The other objective is to validate that security controls are implemented with few or no vulnerabilities.   
+  These are common vulnerabilities, such as  the OWASP Top Ten, as well as vulnerabilities that have been previously identified with security assessments during the SDLC, such as threat modeling, source code analysis and penetration test. 
+
+Security Requirements Documenation 
+
+  The first step in the documentation of security requirements is to under the business requirements. 
+  A business requirement document can provide intitial high-level informaiton on the expected functionality of the application. 
+  For example, the main purpose of an applicaiton may be to provide financial services to customers or to allow goods to be purchased from an on-line catalog. 
+  A security section of the business requirements should highlight the need to protect the custoemr data as well as to comply with the applicable security documentation such as regulations, standards, and policies. 
+
+  A general checklist of the applicable regulations, standards, and policies is a good preliminary security compliance analysis for web applications. 
+  For example, compliance regulations can be identified by checking information about the business sector and the country or state where the application will operate. 
+  Some of these compliance guidelines and regulations might translate into specific technical requirements for security controls. 
+  For example, in the case of financial applications, the compliance with the FFIEC guidelines for authentication requires that finanical institutions implement applications that mitigate weak authentication risks with multi-layered security control and multi-factor authentication. 
+
+  Applicable industry standards for security need also to be captured by the general security requirement checklist. 
+  For example, in the case of applications that handle customer credit card data, the compliance with the PCI DDS standard forbids the storage of PINS and CVV@ data and requires the merchant protect magnetic strip data in storage and transmission with encryption and on display by masking. 
+  Such PCI DSS security requirements could be validated via source code analysis. 
+
+  Another section of the checklist needs to enforce general requirements for compliance with the organization's information security standards and policies.
+  From the functional requirements perspective, requirements for security control need to map to a specific sectionof the information security standards. 
+  An example of such requirement can be: "a password complexity of six alphanumeric characters must be enforced by the authentication controls used by the application."
+  When security requirmentsmap to compliance rules a security test can validate the exposure of the compliance risks. 
+  If violation with information security (Page 16). 
   
   
 
