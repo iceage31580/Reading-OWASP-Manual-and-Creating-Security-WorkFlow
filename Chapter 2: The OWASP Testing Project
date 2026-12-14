@@ -490,7 +490,12 @@ Security Requirements Validation
 
 Threats and Countermeasures Taxonomies
 
-  A threat and countermeasure classification, which takes into consideration root causes of vulnerabilities, is the critical factor in verifying that secur(Page 17). 
+  A threat and countermeasure classification, which takes into consideration root causes of vulnerabilities, is the critical factor in verifying that security controls are designed, coded, and built to mitigate the impact of the exposure of such vulnerabilities. (Page 17).
+  In the case of web applications, the exposure of security controls to common vulnerabilities, such as the OWASP Top Ten, can be a good starting point to derive general security requirements. 
+  More specifically, the web application security frame provides a classification of vulnerabilities that can be documented in different guidelines and standards. 
+
+  The focus of a threat and counter measure categorization is to define securiy requirements in terms of the threats and the root cause of the vulnerability. 
+  A threat can be categorized by using STRIDE as Spoofing, Tampering, Repudiation, Information disclosure, Denial of Service, and Elevation of Privilege. (Page 17). 
 
 
 
